@@ -275,3 +275,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details on adding skills, reporting b
 ## 📄 License
 
 Original skills are released under the [MIT License](LICENSE). Submodule skills retain their original upstream licenses.
+
+
+## Archived sources
+
+`archive/ai-coding-skills/` is the former [`ai-coding-skills`](https://github.com/LeoLin990405/ai-coding-skills) repository, merged here on 2026-10-20 during the repo cleanup. Its ~23 skills are not yet part of the canonical category tree; migrate the ones you still want into `development/` (or a new category) before deleting this archive.

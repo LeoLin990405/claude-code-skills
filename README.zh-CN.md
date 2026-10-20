@@ -123,3 +123,8 @@ git clone --recurse-submodules https://github.com/LeoLin990405/claude-code-skill
 ## 📄 许可
 
 原创技能以 [MIT](LICENSE) 发布。子模块技能保留其上游原始许可。
+
+
+## 归档来源
+
+`archive/ai-coding-skills/` 是原 [ai-coding-skills](https://github.com/LeoLin990405/ai-coding-skills) 仓库，2026-10-20 整理仓库时并入。它的约 23 个 skill 尚未进入 canonical 分类目录；如仍需使用，请先挑需要的迁进 `development/`（或新分类），再删除本归档目录。
