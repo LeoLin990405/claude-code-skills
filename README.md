@@ -246,7 +246,7 @@ If this collection is useful to you, consider leaving a ⭐ — it helps others 
 
 ## 📄 License & attribution
 
-The repository's own code and original skills are released under the [MIT License](LICENSE),
+The repository's own code and original skills are released under the [MITNC-1.0 (`LicenseRef-MITNC-1.0`)](LICENSE),
 copyright © 2025 LeoLin990405. There is no separate `NOTICE` file; third-party terms are kept
 inside the skill directories.
 
